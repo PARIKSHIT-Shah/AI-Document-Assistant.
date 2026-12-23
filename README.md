@@ -1,4 +1,4 @@
-# DocMind AI — Chat with your documents (Java + RAG + MERN + Groq)
+# DocReader AI — Chat with your documents :
 
 Upload a PDF / DOCX / TXT / MD file, then ask anything about it. The app finds the most relevant
 parts of the document (RAG) and Groq's LLM answers in simple language, with the source passages shown.
