@@ -59,7 +59,6 @@ npm install
 npm run dev                  # http://localhost:5173
 ```
 
-Open http://localhost:5173, upload a PDF and start asking questions.
 
 ## 3. Deploy
 
