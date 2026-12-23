@@ -6,3 +6,4 @@
         }
     ]
 }
+// This configuration file is used by Vercel to define custom routing rules for your application. In this case, it specifies that all incoming requests (matching the pattern "/(.*)") should be rewritten to the "/api" endpoint. This is useful for directing traffic to your API routes while keeping the frontend and backend separate.
